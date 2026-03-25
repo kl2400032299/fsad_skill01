@@ -1,2 +1,3 @@
 This is my Git experiment notes.
-Learning Git version control.
+Learning Git version control.'
+Bug fix changes added 
